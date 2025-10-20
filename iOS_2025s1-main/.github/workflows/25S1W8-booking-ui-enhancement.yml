@@ -1,0 +1,149 @@
+name: iOS CI for 25s1sprint2 25S1W8-booking-ui-enhancement
+
+on:
+  push:
+    branches: [feature/25S1W8-booking-ui-enhancement]
+  pull_request:
+    branches: [25s1-sprint2]
+
+jobs:
+  build-and-test:
+    runs-on: macos-14
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Generate awsconfiguration.json
+        run: |
+          cat <<EOF > awsconfiguration.json
+          {
+              "UserAgent": "aws-amplify-cli/0.1.0",
+              "Version": "0.1.0",
+              "IdentityManager": {
+                  "Default": {}
+              },
+              "CognitoUserPool": {
+                  "Default": {
+                      "PoolId": "ap-southeast-2_K5aoDYo7l",
+                      "AppClientId": "cdd8ot91f6fhaippi9jp0cclh",
+                      "Region": "ap-southeast-2"
+                  }
+              },
+              "Auth": {
+                  "Default": {
+                      "authenticationFlowType": "USER_SRP_AUTH",
+                      "socialProviders": [],
+                      "usernameAttributes": [
+                          "EMAIL"
+                      ],
+                      "signupAttributes": [
+                          "EMAIL"
+                      ],
+                      "passwordProtectionSettings": {
+                          "passwordPolicyMinLength": 10,
+                          "passwordPolicyCharacters": []
+                      },
+                      "mfaConfiguration": "OFF",
+                      "mfaTypes": [],
+                      "verificationMechanisms": [
+                          "EMAIL"
+                      ]
+                  }
+              }
+          }
+          EOF
+      - name: Generate amplifyconfiguration.json
+        run: |
+          cat <<EOF > amplifyconfiguration.json
+          {
+              "UserAgent": "aws-amplify-cli/2.0",
+              "Version": "1.0",
+              "auth": {
+                  "plugins": {
+                      "awsCognitoAuthPlugin": {
+                          "UserAgent": "aws-amplify-cli/0.1.0",
+                          "Version": "0.1.0",
+                          "IdentityManager": {
+                              "Default": {}
+                          },
+                          "CognitoUserPool": {
+                              "Default": {
+                                  "PoolId": "ap-southeast-2_K5aoDYo7l",
+                                  "AppClientId": "cdd8ot91f6fhaippi9jp0cclh",
+                                  "Region": "ap-southeast-2"
+                              }
+                          },
+                          "Auth": {
+                              "Default": {
+                                  "authenticationFlowType": "USER_SRP_AUTH",
+                                  "socialProviders": [],
+                                  "usernameAttributes": [
+                                      "EMAIL"
+                                  ],
+                                  "signupAttributes": [
+                                      "EMAIL"
+                                  ],
+                                  "passwordProtectionSettings": {
+                                      "passwordPolicyMinLength": 10,
+                                      "passwordPolicyCharacters": []
+                                  },
+                                  "mfaConfiguration": "OFF",
+                                  "mfaTypes": [],
+                                  "verificationMechanisms": [
+                                      "EMAIL"
+                                  ]
+                              }
+                          }
+                      }
+                  }
+              },
+              "api": {
+                  "plugins": {
+                      "awsAPIPlugin": {
+                          "getAllHotels": {
+                              "endpointType": "REST",
+                              "endpoint": "https://22d8lchkp9.execute-api.ap-southeast-2.amazonaws.com",
+                              "region": "ap-southeast-2",
+                              "authorizationType": "AMAZON_COGNITO_USER_POOLS"
+                          },
+                          "saveOrders": {
+                              "endpointType": "REST",
+                              "endpoint": "https://94mk3lc0sg.execute-api.ap-southeast-2.amazonaws.com/default",
+                              "region": "ap-southeast-2",
+                              "authorizationType": "AMAZON_COGNITO_USER_POOLS"
+                          },
+                          "getUserOrders": {
+                              "endpointType": "REST",
+                              "endpoint": "https://62cc2gloch.execute-api.ap-southeast-2.amazonaws.com",
+                              "region": "ap-southeast-2",
+                              "authorizationType": "AMAZON_COGNITO_USER_POOLS"
+                          },
+                          "cancelOrder": {
+                              "endpointType": "REST",
+                              "endpoint": "https://1wbekxkh00.execute-api.ap-southeast-2.amazonaws.com",
+                              "region": "ap-southeast-2",
+                              "authorizationType": "AMAZON_COGNITO_USER_POOLS"
+                          }
+                      }
+                  }
+              }
+          }
+          EOF
+      - name: Cache DerivedData
+        uses: actions/cache@v4
+        with:
+          path: ~/Library/Developer/Xcode/DerivedData
+          key:  ${{ runner.os }}-derived-${{ hashFiles('**/*.[sS]wift') }}
+          restore-keys: ${{ runner.os }}-derived-
+
+      - name: Build & Run Tests
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project "Shower Away.xcodeproj" \
+            -scheme  "Shower Away" \
+            -destination 'platform=iOS Simulator,name=iPhone 16,OS=latest' \
+            CODE_SIGNING_ALLOWED=NO \
+            clean test \
+            | xcpretty --test --color

@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-showeraway-dev-221010-authRole",
+      "UnauthRoleArn": "arn:aws:iam::267969077731:role/amplify-showeraway-dev-221010-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::267969077731:role/amplify-showeraway-dev-221010-authRole",
+      "Region": "ap-southeast-2",
+      "DeploymentBucketName": "amplify-showeraway-dev-221010-deployment",
+      "UnauthRoleName": "amplify-showeraway-dev-221010-unauthRole",
+      "StackName": "amplify-showeraway-dev-221010",
+      "StackId": "arn:aws:cloudformation:ap-southeast-2:267969077731:stack/amplify-showeraway-dev-221010/7c7e8d30-5bc8-11ef-b980-02e112f141f7",
+      "AmplifyAppId": "d3duuyezibfaqp"
+    },
+    "categories": {
+      "auth": {
+        "showeraway": {}
+      }
+    }
+  }
+}

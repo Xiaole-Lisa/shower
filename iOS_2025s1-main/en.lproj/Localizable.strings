@@ -1,0 +1,26 @@
+/* 
+  Localizable.strings
+  Shower Away
+
+  Created by Jin Yang on 11/5/2025.
+  
+*/
+/* Confirm Account Title */
+"authenticator.confirmSignUp.title" = "Confirm Your Account";
+
+/* Confirm Password Label */
+"authenticator.field.confirmPassword.label" = "Confirm Password";
+
+/* "Create Account" Button */
+"authenticator.signUp.button.createAccount" = "Create Account";
+
+/* "Send Code" Button */
+"authenticator.resetPassword.button.sendCode" = "Send Code";
+
+/* "New Password" Label */
+"authenticator.field.newPassword.label" = "New Password";
+
+/* Reset Password Page Title */
+"authenticator.resetPassword.title" = "Reset Your Password";
+/* Confirm Password Label (Reset Flow) */
+"authenticator.field.confirmNewPassword.label" = "Confirm Password"; 

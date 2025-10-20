@@ -1,0 +1,876 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3A9335262DC06F530093E258 /* HotelFee.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9335222DC06F530093E258 /* HotelFee.swift */; };
+		3A9335272DC06F530093E258 /* HotelRate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9335242DC06F530093E258 /* HotelRate.swift */; };
+		3A9335282DC06F530093E258 /* HotelFeeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9335232DC06F530093E258 /* HotelFeeViewModel.swift */; };
+		3A9335292DC06F530093E258 /* HotelRateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9335252DC06F530093E258 /* HotelRateViewModel.swift */; };
+		4E571074A7DFF501D8157955 /* amplifyconfiguration.json in Resources */ = {isa = PBXBuildFile; fileRef = 858BB8B87609810B0E0D4C86 /* amplifyconfiguration.json */; };
+		A674C4FA11F08579286F2AFF /* awsconfiguration.json in Resources */ = {isa = PBXBuildFile; fileRef = 9AD71CCB57E6482A8AACCE11 /* awsconfiguration.json */; };
+		AB70BC642DD2E139006518E0 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = AB412EF42DCFB4CA00B46208 /* Localizable.strings */; };
+		AB84118A2DDF12C2005D3985 /* Shower-Away-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = F61C94C02C84DDD700066276 /* Shower-Away-Info.plist */; };
+		F60264602C85F6150070181A /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F602645F2C85F6150070181A /* CardView.swift */; };
+		F60264632C85F6EF0070181A /* TermsAndPrivacyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60264622C85F6EF0070181A /* TermsAndPrivacyView.swift */; };
+		F60264672C85FC050070181A /* FAQItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60264662C85FC050070181A /* FAQItem.swift */; };
+		F60264692C85FC1D0070181A /* FAQView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60264682C85FC1D0070181A /* FAQView.swift */; };
+		F602646B2C860ACC0070181A /* ContactUsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F602646A2C860ACC0070181A /* ContactUsView.swift */; };
+		F617AF702C8489150085586D /* MapAnnotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F617AF6F2C8489150085586D /* MapAnnotation.swift */; };
+		F61C94C22C84E21A00066276 /* LaunchScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F61C94C12C84E21A00066276 /* LaunchScreenView.swift */; };
+		F625A3482C6FE0EA005BC120 /* HotelDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F625A3472C6FE0EA005BC120 /* HotelDetailsView.swift */; };
+		F625A34A2C6FF473005BC120 /* BookingOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F625A3492C6FF473005BC120 /* BookingOrder.swift */; };
+		F625A34C2C6FF495005BC120 /* BookingListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F625A34B2C6FF495005BC120 /* BookingListView.swift */; };
+		F625A34E2C6FFAC2005BC120 /* BookingOrderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F625A34D2C6FFAC2005BC120 /* BookingOrderViewModel.swift */; };
+		F625A3512C709D5A005BC120 /* Authenticator in Frameworks */ = {isa = PBXBuildFile; productRef = F625A3502C709D5A005BC120 /* Authenticator */; };
+		F625A3532C709FF6005BC120 /* AuthenticatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F625A3522C709FF6005BC120 /* AuthenticatorView.swift */; };
+		F625A3572C70B7BE005BC120 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F625A3562C70B7BE005BC120 /* MainView.swift */; };
+		F62ECE2E2C7F0FC50057C759 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F62ECE2D2C7F0FC50057C759 /* AppState.swift */; };
+		F65A16662C6F95D700195674 /* InfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65A16652C6F95D700195674 /* InfoView.swift */; };
+		F65A16682C6FA51C00195674 /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65A16672C6FA51C00195674 /* MapView.swift */; };
+		F65A166A2C6FA5DC00195674 /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65A16692C6FA5DC00195674 /* MapScreen.swift */; };
+		F65A166C2C6FB12100195674 /* Hotel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65A166B2C6FB12100195674 /* Hotel.swift */; };
+		F65A166E2C6FB16500195674 /* HotelViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65A166D2C6FB16500195674 /* HotelViewModel.swift */; };
+		F65A16702C6FB27C00195674 /* HotelCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F65A166F2C6FB27C00195674 /* HotelCardView.swift */; };
+		F66437442CAE6754006A53D4 /* AccountDeletionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F66437432CAE6754006A53D4 /* AccountDeletionView.swift */; };
+		F66437462CAE6970006A53D4 /* AccountDeletionPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F66437452CAE6970006A53D4 /* AccountDeletionPolicyView.swift */; };
+		F67FE5482C85BCE800B2D0E9 /* Country_Region_List.swift in Sources */ = {isa = PBXBuildFile; fileRef = F67FE5472C85BCE800B2D0E9 /* Country_Region_List.swift */; };
+		F67FE54A2C85D48400B2D0E9 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F67FE5492C85D48300B2D0E9 /* ProfileView.swift */; };
+		F67FE54C2C85DBF900B2D0E9 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F67FE54B2C85DBF800B2D0E9 /* EditProfileView.swift */; };
+		F67FE54E2C85E4DD00B2D0E9 /* AboutUsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F67FE54D2C85E4DC00B2D0E9 /* AboutUsView.swift */; };
+		F69C52A22C6F660F008FBD70 /* AWSAPIPlugin in Frameworks */ = {isa = PBXBuildFile; productRef = F69C52A12C6F660F008FBD70 /* AWSAPIPlugin */; };
+		F69C52A42C6F660F008FBD70 /* AWSCloudWatchLoggingPlugin in Frameworks */ = {isa = PBXBuildFile; productRef = F69C52A32C6F660F008FBD70 /* AWSCloudWatchLoggingPlugin */; };
+		F69C52A62C6F660F008FBD70 /* AWSCognitoAuthPlugin in Frameworks */ = {isa = PBXBuildFile; productRef = F69C52A52C6F660F008FBD70 /* AWSCognitoAuthPlugin */; };
+		F69C52A82C6F660F008FBD70 /* AWSDataStorePlugin in Frameworks */ = {isa = PBXBuildFile; productRef = F69C52A72C6F660F008FBD70 /* AWSDataStorePlugin */; };
+		F69C52AA2C6F660F008FBD70 /* AWSLocationGeoPlugin in Frameworks */ = {isa = PBXBuildFile; productRef = F69C52A92C6F660F008FBD70 /* AWSLocationGeoPlugin */; };
+		F6AF142E2C61283E0063E308 /* Shower_AwayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AF142D2C61283E0063E308 /* Shower_AwayApp.swift */; };
+		F6AF14302C61283E0063E308 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AF142F2C61283E0063E308 /* ContentView.swift */; };
+		F6AF14322C61283F0063E308 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F6AF14312C61283F0063E308 /* Assets.xcassets */; };
+		F6AF14352C61283F0063E308 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F6AF14342C61283F0063E308 /* Preview Assets.xcassets */; };
+		F6AF143F2C61283F0063E308 /* Shower_AwayTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AF143E2C61283F0063E308 /* Shower_AwayTests.swift */; };
+		F6AF14492C61283F0063E308 /* Shower_AwayUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AF14482C61283F0063E308 /* Shower_AwayUITests.swift */; };
+		F6AF144B2C61283F0063E308 /* Shower_AwayUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6AF144A2C61283F0063E308 /* Shower_AwayUITestsLaunchTests.swift */; };
+		F6CF1C552C784CA600E810C4 /* MorePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6CF1C542C784CA600E810C4 /* MorePageView.swift */; };
+		F6E9A7D92CAB24F50083D40F /* BookingCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E9A7D82CAB24F50083D40F /* BookingCardView.swift */; };
+		F6E9A7DB2CAB308D0083D40F /* ChangePasswordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6E9A7DA2CAB308D0083D40F /* ChangePasswordView.swift */; };
+		F6EEB12F2C84960D009A113B /* BookingConfirmationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6EEB12E2C84960D009A113B /* BookingConfirmationSheet.swift */; };
+		F6F746F42CA9AD6600E38C0F /* BookingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6F746F32CA9AD6600E38C0F /* BookingManager.swift */; };
+		F6F746F82CAAA26400E38C0F /* NewsPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6F746F72CAAA26400E38C0F /* NewsPageView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F6AF143B2C61283F0063E308 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6AF14222C61283E0063E308 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6AF14292C61283E0063E308;
+			remoteInfo = "Shower Away";
+		};
+		F6AF14452C61283F0063E308 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F6AF14222C61283E0063E308 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6AF14292C61283E0063E308;
+			remoteInfo = "Shower Away";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3A9335222DC06F530093E258 /* HotelFee.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelFee.swift; sourceTree = "<group>"; };
+		3A9335232DC06F530093E258 /* HotelFeeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelFeeViewModel.swift; sourceTree = "<group>"; };
+		3A9335242DC06F530093E258 /* HotelRate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelRate.swift; sourceTree = "<group>"; };
+		3A9335252DC06F530093E258 /* HotelRateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelRateViewModel.swift; sourceTree = "<group>"; };
+		858BB8B87609810B0E0D4C86 /* amplifyconfiguration.json */ = {isa = PBXFileReference; explicitFileType = text.json; path = amplifyconfiguration.json; sourceTree = "<group>"; };
+		9AD71CCB57E6482A8AACCE11 /* awsconfiguration.json */ = {isa = PBXFileReference; explicitFileType = text.json; path = awsconfiguration.json; sourceTree = "<group>"; };
+		AB412EF52DCFB4CA00B46208 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F602645F2C85F6150070181A /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		F60264622C85F6EF0070181A /* TermsAndPrivacyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TermsAndPrivacyView.swift; sourceTree = "<group>"; };
+		F60264662C85FC050070181A /* FAQItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FAQItem.swift; sourceTree = "<group>"; };
+		F60264682C85FC1D0070181A /* FAQView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FAQView.swift; sourceTree = "<group>"; };
+		F602646A2C860ACC0070181A /* ContactUsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContactUsView.swift; sourceTree = "<group>"; };
+		F617AF6F2C8489150085586D /* MapAnnotation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapAnnotation.swift; sourceTree = "<group>"; };
+		F61C94C02C84DDD700066276 /* Shower-Away-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Shower-Away-Info.plist"; sourceTree = SOURCE_ROOT; };
+		F61C94C12C84E21A00066276 /* LaunchScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchScreenView.swift; sourceTree = "<group>"; };
+		F625A3472C6FE0EA005BC120 /* HotelDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelDetailsView.swift; sourceTree = "<group>"; };
+		F625A3492C6FF473005BC120 /* BookingOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingOrder.swift; sourceTree = "<group>"; };
+		F625A34B2C6FF495005BC120 /* BookingListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingListView.swift; sourceTree = "<group>"; };
+		F625A34D2C6FFAC2005BC120 /* BookingOrderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingOrderViewModel.swift; sourceTree = "<group>"; };
+		F625A3522C709FF6005BC120 /* AuthenticatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticatorView.swift; sourceTree = "<group>"; };
+		F625A3562C70B7BE005BC120 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		F62ECE2D2C7F0FC50057C759 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		F65A16652C6F95D700195674 /* InfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoView.swift; sourceTree = "<group>"; };
+		F65A16672C6FA51C00195674 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		F65A16692C6FA5DC00195674 /* MapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
+		F65A166B2C6FB12100195674 /* Hotel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hotel.swift; sourceTree = "<group>"; };
+		F65A166D2C6FB16500195674 /* HotelViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelViewModel.swift; sourceTree = "<group>"; };
+		F65A166F2C6FB27C00195674 /* HotelCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotelCardView.swift; sourceTree = "<group>"; };
+		F66437432CAE6754006A53D4 /* AccountDeletionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountDeletionView.swift; sourceTree = "<group>"; };
+		F66437452CAE6970006A53D4 /* AccountDeletionPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountDeletionPolicyView.swift; sourceTree = "<group>"; };
+		F67FE5472C85BCE800B2D0E9 /* Country_Region_List.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Country_Region_List.swift; sourceTree = "<group>"; };
+		F67FE5492C85D48300B2D0E9 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		F67FE54B2C85DBF800B2D0E9 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		F67FE54D2C85E4DC00B2D0E9 /* AboutUsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutUsView.swift; sourceTree = "<group>"; };
+		F6AF142A2C61283E0063E308 /* Shower Away.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Shower Away.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6AF142D2C61283E0063E308 /* Shower_AwayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shower_AwayApp.swift; sourceTree = "<group>"; };
+		F6AF142F2C61283E0063E308 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F6AF14312C61283F0063E308 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F6AF14342C61283F0063E308 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F6AF143A2C61283F0063E308 /* Shower AwayTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Shower AwayTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6AF143E2C61283F0063E308 /* Shower_AwayTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shower_AwayTests.swift; sourceTree = "<group>"; };
+		F6AF14442C61283F0063E308 /* Shower AwayUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Shower AwayUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6AF14482C61283F0063E308 /* Shower_AwayUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shower_AwayUITests.swift; sourceTree = "<group>"; };
+		F6AF144A2C61283F0063E308 /* Shower_AwayUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shower_AwayUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F6CF1C542C784CA600E810C4 /* MorePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MorePageView.swift; sourceTree = "<group>"; };
+		F6E9A7D82CAB24F50083D40F /* BookingCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingCardView.swift; sourceTree = "<group>"; };
+		F6E9A7DA2CAB308D0083D40F /* ChangePasswordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChangePasswordView.swift; sourceTree = "<group>"; };
+		F6EEB12E2C84960D009A113B /* BookingConfirmationSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingConfirmationSheet.swift; sourceTree = "<group>"; };
+		F6F746F32CA9AD6600E38C0F /* BookingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingManager.swift; sourceTree = "<group>"; };
+		F6F746F72CAAA26400E38C0F /* NewsPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsPageView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F6AF14272C61283E0063E308 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F69C52A22C6F660F008FBD70 /* AWSAPIPlugin in Frameworks */,
+				F69C52AA2C6F660F008FBD70 /* AWSLocationGeoPlugin in Frameworks */,
+				F625A3512C709D5A005BC120 /* Authenticator in Frameworks */,
+				F69C52A42C6F660F008FBD70 /* AWSCloudWatchLoggingPlugin in Frameworks */,
+				F69C52A62C6F660F008FBD70 /* AWSCognitoAuthPlugin in Frameworks */,
+				F69C52A82C6F660F008FBD70 /* AWSDataStorePlugin in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AF14372C61283F0063E308 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AF14412C61283F0063E308 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5DA55465F7BD44202A700295 /* AmplifyConfig */ = {
+			isa = PBXGroup;
+			children = (
+				9AD71CCB57E6482A8AACCE11 /* awsconfiguration.json */,
+				858BB8B87609810B0E0D4C86 /* amplifyconfiguration.json */,
+			);
+			name = AmplifyConfig;
+			sourceTree = "<group>";
+		};
+		F6AF14212C61283E0063E308 = {
+			isa = PBXGroup;
+			children = (
+				AB412EF42DCFB4CA00B46208 /* Localizable.strings */,
+				F6AF142C2C61283E0063E308 /* Shower Away */,
+				F6AF143D2C61283F0063E308 /* Shower AwayTests */,
+				F6AF14472C61283F0063E308 /* Shower AwayUITests */,
+				F6AF142B2C61283E0063E308 /* Products */,
+				5DA55465F7BD44202A700295 /* AmplifyConfig */,
+			);
+			sourceTree = "<group>";
+		};
+		F6AF142B2C61283E0063E308 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F6AF142A2C61283E0063E308 /* Shower Away.app */,
+				F6AF143A2C61283F0063E308 /* Shower AwayTests.xctest */,
+				F6AF14442C61283F0063E308 /* Shower AwayUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F6AF142C2C61283E0063E308 /* Shower Away */ = {
+			isa = PBXGroup;
+			children = (
+				F61C94C02C84DDD700066276 /* Shower-Away-Info.plist */,
+				F6AF14582C61284C0063E308 /* Models */,
+				F6AF14572C6128450063E308 /* Views */,
+				F6AF142D2C61283E0063E308 /* Shower_AwayApp.swift */,
+				F6AF142F2C61283E0063E308 /* ContentView.swift */,
+				F6AF14312C61283F0063E308 /* Assets.xcassets */,
+				F6AF14332C61283F0063E308 /* Preview Content */,
+			);
+			path = "Shower Away";
+			sourceTree = "<group>";
+		};
+		F6AF14332C61283F0063E308 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F6AF14342C61283F0063E308 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F6AF143D2C61283F0063E308 /* Shower AwayTests */ = {
+			isa = PBXGroup;
+			children = (
+				F6AF143E2C61283F0063E308 /* Shower_AwayTests.swift */,
+			);
+			path = "Shower AwayTests";
+			sourceTree = "<group>";
+		};
+		F6AF14472C61283F0063E308 /* Shower AwayUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F6AF14482C61283F0063E308 /* Shower_AwayUITests.swift */,
+				F6AF144A2C61283F0063E308 /* Shower_AwayUITestsLaunchTests.swift */,
+			);
+			path = "Shower AwayUITests";
+			sourceTree = "<group>";
+		};
+		F6AF14572C6128450063E308 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F61C94C12C84E21A00066276 /* LaunchScreenView.swift */,
+				F625A3562C70B7BE005BC120 /* MainView.swift */,
+				F625A3522C709FF6005BC120 /* AuthenticatorView.swift */,
+				F65A16652C6F95D700195674 /* InfoView.swift */,
+				F65A16672C6FA51C00195674 /* MapView.swift */,
+				F617AF6F2C8489150085586D /* MapAnnotation.swift */,
+				F65A16692C6FA5DC00195674 /* MapScreen.swift */,
+				F65A166F2C6FB27C00195674 /* HotelCardView.swift */,
+				F625A3472C6FE0EA005BC120 /* HotelDetailsView.swift */,
+				F6EEB12E2C84960D009A113B /* BookingConfirmationSheet.swift */,
+				F625A34B2C6FF495005BC120 /* BookingListView.swift */,
+				F6E9A7D82CAB24F50083D40F /* BookingCardView.swift */,
+				F6CF1C542C784CA600E810C4 /* MorePageView.swift */,
+				F67FE5492C85D48300B2D0E9 /* ProfileView.swift */,
+				F6E9A7DA2CAB308D0083D40F /* ChangePasswordView.swift */,
+				F66437432CAE6754006A53D4 /* AccountDeletionView.swift */,
+				F66437452CAE6970006A53D4 /* AccountDeletionPolicyView.swift */,
+				F67FE54B2C85DBF800B2D0E9 /* EditProfileView.swift */,
+				F67FE54D2C85E4DC00B2D0E9 /* AboutUsView.swift */,
+				F602645F2C85F6150070181A /* CardView.swift */,
+				F60264622C85F6EF0070181A /* TermsAndPrivacyView.swift */,
+				F60264682C85FC1D0070181A /* FAQView.swift */,
+				F602646A2C860ACC0070181A /* ContactUsView.swift */,
+				F6F746F72CAAA26400E38C0F /* NewsPageView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F6AF14582C61284C0063E308 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3A9335222DC06F530093E258 /* HotelFee.swift */,
+				3A9335232DC06F530093E258 /* HotelFeeViewModel.swift */,
+				3A9335242DC06F530093E258 /* HotelRate.swift */,
+				3A9335252DC06F530093E258 /* HotelRateViewModel.swift */,
+				F65A166B2C6FB12100195674 /* Hotel.swift */,
+				F65A166D2C6FB16500195674 /* HotelViewModel.swift */,
+				F625A3492C6FF473005BC120 /* BookingOrder.swift */,
+				F625A34D2C6FFAC2005BC120 /* BookingOrderViewModel.swift */,
+				F62ECE2D2C7F0FC50057C759 /* AppState.swift */,
+				F67FE5472C85BCE800B2D0E9 /* Country_Region_List.swift */,
+				F60264662C85FC050070181A /* FAQItem.swift */,
+				F6F746F32CA9AD6600E38C0F /* BookingManager.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F6AF14292C61283E0063E308 /* Shower Away */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6AF144E2C61283F0063E308 /* Build configuration list for PBXNativeTarget "Shower Away" */;
+			buildPhases = (
+				F6AF14262C61283E0063E308 /* Sources */,
+				F6AF14272C61283E0063E308 /* Frameworks */,
+				F6AF14282C61283E0063E308 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Shower Away";
+			packageProductDependencies = (
+				F69C52A12C6F660F008FBD70 /* AWSAPIPlugin */,
+				F69C52A32C6F660F008FBD70 /* AWSCloudWatchLoggingPlugin */,
+				F69C52A52C6F660F008FBD70 /* AWSCognitoAuthPlugin */,
+				F69C52A72C6F660F008FBD70 /* AWSDataStorePlugin */,
+				F69C52A92C6F660F008FBD70 /* AWSLocationGeoPlugin */,
+				F625A3502C709D5A005BC120 /* Authenticator */,
+			);
+			productName = "Shower Away";
+			productReference = F6AF142A2C61283E0063E308 /* Shower Away.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6AF14392C61283F0063E308 /* Shower AwayTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6AF14512C61283F0063E308 /* Build configuration list for PBXNativeTarget "Shower AwayTests" */;
+			buildPhases = (
+				F6AF14362C61283F0063E308 /* Sources */,
+				F6AF14372C61283F0063E308 /* Frameworks */,
+				F6AF14382C61283F0063E308 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F6AF143C2C61283F0063E308 /* PBXTargetDependency */,
+			);
+			name = "Shower AwayTests";
+			productName = "Shower AwayTests";
+			productReference = F6AF143A2C61283F0063E308 /* Shower AwayTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F6AF14432C61283F0063E308 /* Shower AwayUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6AF14542C61283F0063E308 /* Build configuration list for PBXNativeTarget "Shower AwayUITests" */;
+			buildPhases = (
+				F6AF14402C61283F0063E308 /* Sources */,
+				F6AF14412C61283F0063E308 /* Frameworks */,
+				F6AF14422C61283F0063E308 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F6AF14462C61283F0063E308 /* PBXTargetDependency */,
+			);
+			name = "Shower AwayUITests";
+			productName = "Shower AwayUITests";
+			productReference = F6AF14442C61283F0063E308 /* Shower AwayUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F6AF14222C61283E0063E308 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					F6AF14292C61283E0063E308 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					F6AF14392C61283F0063E308 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = F6AF14292C61283E0063E308;
+					};
+					F6AF14432C61283F0063E308 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = F6AF14292C61283E0063E308;
+					};
+				};
+			};
+			buildConfigurationList = F6AF14252C61283E0063E308 /* Build configuration list for PBXProject "Shower Away" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F6AF14212C61283E0063E308;
+			packageReferences = (
+				F69C52A02C6F660F008FBD70 /* XCRemoteSwiftPackageReference "amplify-swift" */,
+				F625A34F2C709CED005BC120 /* XCRemoteSwiftPackageReference "amplify-ui-swift-authenticator" */,
+			);
+			productRefGroup = F6AF142B2C61283E0063E308 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6AF14292C61283E0063E308 /* Shower Away */,
+				F6AF14392C61283F0063E308 /* Shower AwayTests */,
+				F6AF14432C61283F0063E308 /* Shower AwayUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F6AF14282C61283E0063E308 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB84118A2DDF12C2005D3985 /* Shower-Away-Info.plist in Resources */,
+				AB70BC642DD2E139006518E0 /* Localizable.strings in Resources */,
+				F6AF14352C61283F0063E308 /* Preview Assets.xcassets in Resources */,
+				F6AF14322C61283F0063E308 /* Assets.xcassets in Resources */,
+				A674C4FA11F08579286F2AFF /* awsconfiguration.json in Resources */,
+				4E571074A7DFF501D8157955 /* amplifyconfiguration.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AF14382C61283F0063E308 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AF14422C61283F0063E308 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F6AF14262C61283E0063E308 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F65A16682C6FA51C00195674 /* MapView.swift in Sources */,
+				F61C94C22C84E21A00066276 /* LaunchScreenView.swift in Sources */,
+				3A9335262DC06F530093E258 /* HotelFee.swift in Sources */,
+				3A9335272DC06F530093E258 /* HotelRate.swift in Sources */,
+				3A9335282DC06F530093E258 /* HotelFeeViewModel.swift in Sources */,
+				3A9335292DC06F530093E258 /* HotelRateViewModel.swift in Sources */,
+				F60264632C85F6EF0070181A /* TermsAndPrivacyView.swift in Sources */,
+				F65A166E2C6FB16500195674 /* HotelViewModel.swift in Sources */,
+				F62ECE2E2C7F0FC50057C759 /* AppState.swift in Sources */,
+				F6EEB12F2C84960D009A113B /* BookingConfirmationSheet.swift in Sources */,
+				F65A166C2C6FB12100195674 /* Hotel.swift in Sources */,
+				F6E9A7DB2CAB308D0083D40F /* ChangePasswordView.swift in Sources */,
+				F625A34C2C6FF495005BC120 /* BookingListView.swift in Sources */,
+				F625A34E2C6FFAC2005BC120 /* BookingOrderViewModel.swift in Sources */,
+				F602646B2C860ACC0070181A /* ContactUsView.swift in Sources */,
+				F6F746F82CAAA26400E38C0F /* NewsPageView.swift in Sources */,
+				F65A166A2C6FA5DC00195674 /* MapScreen.swift in Sources */,
+				F60264692C85FC1D0070181A /* FAQView.swift in Sources */,
+				F6AF14302C61283E0063E308 /* ContentView.swift in Sources */,
+				F67FE5482C85BCE800B2D0E9 /* Country_Region_List.swift in Sources */,
+				F625A3572C70B7BE005BC120 /* MainView.swift in Sources */,
+				F60264672C85FC050070181A /* FAQItem.swift in Sources */,
+				F6F746F42CA9AD6600E38C0F /* BookingManager.swift in Sources */,
+				F65A16702C6FB27C00195674 /* HotelCardView.swift in Sources */,
+				F625A3482C6FE0EA005BC120 /* HotelDetailsView.swift in Sources */,
+				F65A16662C6F95D700195674 /* InfoView.swift in Sources */,
+				F67FE54A2C85D48400B2D0E9 /* ProfileView.swift in Sources */,
+				F67FE54C2C85DBF900B2D0E9 /* EditProfileView.swift in Sources */,
+				F625A3532C709FF6005BC120 /* AuthenticatorView.swift in Sources */,
+				F60264602C85F6150070181A /* CardView.swift in Sources */,
+				F66437462CAE6970006A53D4 /* AccountDeletionPolicyView.swift in Sources */,
+				F625A34A2C6FF473005BC120 /* BookingOrder.swift in Sources */,
+				F67FE54E2C85E4DD00B2D0E9 /* AboutUsView.swift in Sources */,
+				F6AF142E2C61283E0063E308 /* Shower_AwayApp.swift in Sources */,
+				F617AF702C8489150085586D /* MapAnnotation.swift in Sources */,
+				F6CF1C552C784CA600E810C4 /* MorePageView.swift in Sources */,
+				F66437442CAE6754006A53D4 /* AccountDeletionView.swift in Sources */,
+				F6E9A7D92CAB24F50083D40F /* BookingCardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AF14362C61283F0063E308 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AF143F2C61283F0063E308 /* Shower_AwayTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6AF14402C61283F0063E308 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AF144B2C61283F0063E308 /* Shower_AwayUITestsLaunchTests.swift in Sources */,
+				F6AF14492C61283F0063E308 /* Shower_AwayUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F6AF143C2C61283F0063E308 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6AF14292C61283E0063E308 /* Shower Away */;
+			targetProxy = F6AF143B2C61283F0063E308 /* PBXContainerItemProxy */;
+		};
+		F6AF14462C61283F0063E308 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6AF14292C61283E0063E308 /* Shower Away */;
+			targetProxy = F6AF14452C61283F0063E308 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		AB412EF42DCFB4CA00B46208 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AB412EF52DCFB4CA00B46208 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		F6AF144C2C61283F0063E308 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F6AF144D2C61283F0063E308 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F6AF144F2C61283F0063E308 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.05;
+				DEVELOPMENT_ASSET_PATHS = "\"Shower Away/Preview Content\"";
+				DEVELOPMENT_TEAM = 98W6AGNNJH;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Shower-Away-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Refresh.app;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.05;
+				PRODUCT_BUNDLE_IDENTIFIER = com.refresh.publictesting;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F6AF14502C61283F0063E308 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1.05;
+				DEVELOPMENT_ASSET_PATHS = "\"Shower Away/Preview Content\"";
+				DEVELOPMENT_TEAM = 98W6AGNNJH;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Shower-Away-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Refresh.app;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.travel";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.05;
+				PRODUCT_BUNDLE_IDENTIFIER = com.refresh.publictesting;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F6AF14522C61283F0063E308 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NU5TU66WH;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ai.onnxruntime.genai.demo.LocalLLM.Shower-AwayTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Shower Away.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Shower Away";
+			};
+			name = Debug;
+		};
+		F6AF14532C61283F0063E308 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NU5TU66WH;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ai.onnxruntime.genai.demo.LocalLLM.Shower-AwayTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Shower Away.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Shower Away";
+			};
+			name = Release;
+		};
+		F6AF14552C61283F0063E308 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NU5TU66WH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ai.onnxruntime.genai.demo.LocalLLM.Shower-AwayUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Shower Away";
+			};
+			name = Debug;
+		};
+		F6AF14562C61283F0063E308 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2NU5TU66WH;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ai.onnxruntime.genai.demo.LocalLLM.Shower-AwayUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Shower Away";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F6AF14252C61283E0063E308 /* Build configuration list for PBXProject "Shower Away" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6AF144C2C61283F0063E308 /* Debug */,
+				F6AF144D2C61283F0063E308 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6AF144E2C61283F0063E308 /* Build configuration list for PBXNativeTarget "Shower Away" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6AF144F2C61283F0063E308 /* Debug */,
+				F6AF14502C61283F0063E308 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6AF14512C61283F0063E308 /* Build configuration list for PBXNativeTarget "Shower AwayTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6AF14522C61283F0063E308 /* Debug */,
+				F6AF14532C61283F0063E308 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F6AF14542C61283F0063E308 /* Build configuration list for PBXNativeTarget "Shower AwayUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6AF14552C61283F0063E308 /* Debug */,
+				F6AF14562C61283F0063E308 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F625A34F2C709CED005BC120 /* XCRemoteSwiftPackageReference "amplify-ui-swift-authenticator" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aws-amplify/amplify-ui-swift-authenticator";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.6;
+			};
+		};
+		F69C52A02C6F660F008FBD70 /* XCRemoteSwiftPackageReference "amplify-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/aws-amplify/amplify-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.37.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F625A3502C709D5A005BC120 /* Authenticator */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F625A34F2C709CED005BC120 /* XCRemoteSwiftPackageReference "amplify-ui-swift-authenticator" */;
+			productName = Authenticator;
+		};
+		F69C52A12C6F660F008FBD70 /* AWSAPIPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F69C52A02C6F660F008FBD70 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSAPIPlugin;
+		};
+		F69C52A32C6F660F008FBD70 /* AWSCloudWatchLoggingPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F69C52A02C6F660F008FBD70 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSCloudWatchLoggingPlugin;
+		};
+		F69C52A52C6F660F008FBD70 /* AWSCognitoAuthPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F69C52A02C6F660F008FBD70 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSCognitoAuthPlugin;
+		};
+		F69C52A72C6F660F008FBD70 /* AWSDataStorePlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F69C52A02C6F660F008FBD70 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSDataStorePlugin;
+		};
+		F69C52A92C6F660F008FBD70 /* AWSLocationGeoPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F69C52A02C6F660F008FBD70 /* XCRemoteSwiftPackageReference "amplify-swift" */;
+			productName = AWSLocationGeoPlugin;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F6AF14222C61283E0063E308 /* Project object */;
+}
